@@ -1,0 +1,152 @@
+/* .young-serif-regular {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+/* .outfit-<uniquifier> {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: hsl(30, 54%, 90%);
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  /* height: 120vh;
+  width: auto; */
+}
+
+.container {
+  width: 30rem;
+  height: 120vh;
+}
+
+.beer-card {
+  background-color: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.beer-img {
+padding: 20px 20px;
+  width: 120px;
+  height: 240px;
+  display: flex;
+}
+
+.content {
+  padding: 35px;
+}
+
+h1 {
+  font-family: 'Young Serif', serif;
+  font-size: 36px;
+  color: hsl(24, 5%, 18%);
+}
+
+.head {
+  margin: 20px 0 30px;
+  color: hsl(30, 10%, 34%);
+  line-height: 1.6;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-family: 'Young Serif', serif;
+  color: hsl(14, 45%, 36%);
+  margin-bottom: 15px;
+}
+
+.time {
+  background-color: hsl(330, 100%, 98%);
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.time h2 {
+  font-family: 'Outfit', sans-serif;
+  color: hsl(332, 51%, 32%);
+  font-size: 18px;
+}
+
+ul, ol {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  color: hsl(30, 10%, 34%);
+}
+
+li strong {
+  color: hsl(24, 5%, 18%);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid hsl(30, 18%, 87%);
+  margin: 30px 0;
+}
+
+.instructions li::marker {
+  color: hsl(14, 45%, 36%);
+  font-weight: 700;
+}
+
+.bull {
+  color: hsl(30, 10%, 34%);
+  margin-bottom: 20px;
+}
+
+.bull div {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.bull div:last-child {
+  border-bottom: none;
+}
+
+.bread {
+  font-weight: 700;
+  color: hsl(14, 45%, 36%);
+}
+
+@media(max-width:1024px){
+  .beer-img {
+padding: 20px 0px;
+  width: 150px;
+  height: 200px;
+  display: flex;
+  margin-top: -20px;
+}
+.content {
+  padding: 10px;
+}
+}
+
+/* @media(max-width:768px){
+   .beer-img {
+padding: 20px 20px;
+  width: 160px;
+  height: 150px;
+  display: flex;
+}
+} */
